@@ -8,9 +8,9 @@
     "build": "vite build",
     "preview": "vite preview",
     "typecheck": "tsc",
-    "check:content": "node scripts/check-content.mjs",
-    "check:links": "node scripts/check-content.mjs --links",
-    "check:tasks": "node scripts/check-tasks.mjs",
+    "check:content": "node --experimental-strip-types scripts/check-content.mjs",
+    "check:links": "node --experimental-strip-types scripts/check-content.mjs --links",
+    "check:tasks": "node --experimental-strip-types scripts/check-tasks.mjs",
     "check": "npm run typecheck && npm run check:content && npm run check:tasks"
   },
   "dependencies": {

@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --bg: 7 11 24;
+  --panel: 15 22 41;
+  --raised: 26 35 60;
+  --line: 42 54 86;
+  --ink: 232 237 248;
+  --muted: 154 167 196;
+  --accent: 150 160 255;
+  --accent-fill: 79 82 221;
+  --good: 82 214 160;
+  --good-fill: 10 122 84;
+  --bad: 255 134 144;
+  --warn: 247 191 92;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: 243 245 251;
+  --panel: 255 255 255;
+  --raised: 233 237 248;
+  --line: 208 215 233;
+  --ink: 22 28 48;
+  --muted: 84 95 125;
+  --accent: 68 70 200;
+  --accent-fill: 79 82 221;
+  --good: 6 108 74;
+  --good-fill: 10 122 84;
+  --bad: 190 32 58;
+  --warn: 142 86 0;
+}
+
+@layer base {
+  html { background: rgb(var(--bg)); scrollbar-gutter: stable; }
+  body { @apply m-0 min-h-screen min-w-[320px] bg-bg font-sans text-ink antialiased; }
+  :focus-visible { outline: 2px solid rgb(var(--accent)); outline-offset: 2px; }
+  * { scrollbar-width: thin; scrollbar-color: rgb(var(--line)) transparent; }
+}
+
+@layer components {
+  .card { @apply rounded-2xl border border-line bg-panel; }
+  .btn {
+    @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-xl border border-line bg-raised px-4 py-2
+      text-sm font-semibold text-ink transition-colors hover:border-accent disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary { @apply border-transparent bg-accent-fill text-white hover:brightness-110; }
+  .btn-good { @apply border-transparent bg-good-fill text-white hover:brightness-110; }
+  .chip {
+    @apply inline-flex min-h-9 items-center gap-1.5 rounded-lg border border-line bg-panel px-3 py-1.5 text-sm
+      text-muted transition-colors hover:border-accent hover:text-ink;
+  }
+  .chip[aria-pressed='true'], .chip[aria-current='page'] { @apply border-accent bg-raised font-semibold text-ink; }
+  .field { @apply min-h-10 rounded-xl border border-line bg-bg px-3 py-2 text-sm text-ink placeholder:text-muted; }
+}
+
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } }
+.rise { animation: rise 0.25s ease-out; }
+
+/* Подсветка кода: блоки кода тёмные в обеих темах. */
+.code { background: #0b1020; color: #dfe6f7; }
+.code .k { color: #b6a4ff; }
+.code .s { color: #8fe0b0; }
+.code .c { color: #8794b8; font-style: italic; }
+.code .n { color: #ffc37a; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

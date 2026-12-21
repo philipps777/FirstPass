@@ -29,7 +29,7 @@ const WRONG = {
   'react-2': ["function DealCard({deal}){return <article><h3>{deal.title}</h3><p>{deal.amount?`${deal.amount} ₽`:'Сумма не указана'}</p>{deal.overdue&&<span>Просрочено</span>}</article>}"],
   'react-3': ['function DealList({deals}){if(!deals.length)return <p>Сделок пока нет</p>;return <ul>{deals.map((d,i)=><li key={i}>{d.title}</li>)}</ul>}'],
   'react-4': ['function useToggle(i=false){const[v,s]=useState(i);return[v,()=>s(!v)]}'],
-  'react-5': ['function useDebouncedValue(v,d){const[x,s]=useState(v);useEffect(()=>{setTimeout(()=>s(v),d)},[v,d]);return x}', 'function useDebouncedValue(v){return v}'],
+  'react-5': ['function useDebouncedValue(v,d){const[x,s]=useState(v);useEffect(()=>{s(v)},[v,d]);return x}', 'function useDebouncedValue(v){return v}'],
   'react-6': ['function createSelector(i,c){return s=>c(i(s))}'],
   'react-7': ['function createStore(r,i){let s=i;const l=[];return{getState:()=>s,dispatch(a){s=r(s,a);l.forEach(f=>f());return a},subscribe(f){l.push(f);return()=>{const k=l.indexOf(f);if(k>=0)l.splice(k,1)}}}}'],
 };

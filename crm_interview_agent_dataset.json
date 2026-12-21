@@ -1,0 +1,2316 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_name": "crm_fullstack_interview_qa",
+  "source_pdf": "Справочник для технического собеседования (CRM & Full-Stack).pdf",
+  "language": "ru",
+  "total_items": 151,
+  "blocks": [
+    {
+      "category": "html-css",
+      "title": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "count": 32
+    },
+    {
+      "category": "javascript",
+      "title": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "count": 46
+    },
+    {
+      "category": "react",
+      "title": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "count": 31
+    },
+    {
+      "category": "sql-mysql",
+      "title": "Блок 4. Базы данных, SQL и MySQL (Фундамент CRM)",
+      "count": 10
+    },
+    {
+      "category": "typescript-api",
+      "title": "Блок 5. TypeScript и Backend / API (Архитектура приложения)",
+      "count": 6
+    },
+    {
+      "category": "crm-architecture",
+      "title": "Блок 6. Специфика CRM-систем (Бизнес-логика и продакшн)",
+      "count": 6
+    },
+    {
+      "category": "docker",
+      "title": "Блок 7. Docker (Контейнеризация и среда разработки/продакшна)",
+      "count": 10
+    },
+    {
+      "category": "aws",
+      "title": "Блок 8. AWS (Amazon Web Services: инфраструктура и деплой)",
+      "count": 10
+    }
+  ],
+  "items": [
+    {
+      "id": "html-css-01",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 1,
+      "question": "Что такое DOCTYPE и зачем он нужен? Что будет, если его не указать?",
+      "answer": "Инструкция для браузера, указывающая стандарт интерпретации кода (HTML5). Без него браузер переходит в режим совместимости (Quirks Mode) и имитирует поведение старых браузеров 90-х, ломая блочную модель и современную CSS-верстку.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "html-css-02",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 2,
+      "question": "Для чего нужны мета-теги (<meta>)?",
+      "answer": "Передают служебную информацию браузерам и поисковикам: charset=\"UTF-8\" (кодировка), name=\"viewport\" (масштабирование на мобильных), description / keywords (SEO), Open Graph (og:title, og:image — превью ссылок в мессенджерах).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "html-css-03",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 3,
+      "question": "Чем отличается блочный элемент от строчного (inline)?",
+      "answer": "Блочный (div, p, section, h1) начинается с новой строки, занимает всю ширину родителя, принимает любые width, height, margin и padding. Строчный (span, a, strong) идет в одну строку, занимает ширину по контенту, игнорирует width / height, а вертикальные отступы не сдвигают соседние строки.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "html-css-04",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 4,
+      "question": "Почему некоторые символы отображаются в виде квадратов («тофу»)?",
+      "answer": "Либо указана неверная кодировка страницы (например, Windows-1251 вместо UTF-8), либо в подключенном шрифте отсутствует глиф (начертание) для данного символа (редкого эмодзи или спецзнака валюты).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "html-css-05",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 5,
+      "question": "Что такое семантическая верстка и какие теги вы знаете?",
+      "answer": "Использование тегов по смысловому назначению (<header>, <nav>, <main>, <article>, <section>, <aside>, <footer>). Улучшает доступность (скринридеры), помогает SEO и делает структуру кода понятной разработчикам.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "html-css-06",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 6,
+      "question": "Какие типы заголовков существуют в HTML?",
+      "answer": "6 уровней: от <h1> (главный) до <h6>. Тег <h1> должен быть один на страницу и отражать ее суть; не следует пропускать уровни (например, ставить <h4> сразу после <h1>).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "html-css-07",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 7,
+      "question": "Что называется потоком документа и можно ли его изменять?",
+      "answer": "Естественный порядок расположения элементов: блочные идут сверху вниз, строчные слева направо. Вырвать элемент из потока можно с помощью position: absolute, position: fixed или float.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "html-css-08",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 8,
+      "question": "Способы подключения JS к HTML и в чем разница?",
+      "answer": "Обычный <script> останавливает парсинг HTML, скачивает и сразу выполняет скрипт. defer скачивает параллельно, выполняет строго после сборки DOM с сохранением порядка скриптов (лучший выбор для CRM). async скачивает параллельно, выполняет сразу после загрузки, прерывая HTML; порядок не гарантирован (для счетчиков аналитики).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "html-css-09",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 9,
+      "question": "Способы добавления CSS на страницу?",
+      "answer": "1) Внешний файл <link rel=\"stylesheet\" href=\"...\"> (основной способ, кэшируется). 2) Внутренний блок <style> в <head>. 3) Инлайн-атрибут style=\"...\" прямо в теге (высокий приоритет, сложно поддерживать).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "html-css-10",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 10,
+      "question": "В чем разница между reset.css и normalize.css?",
+      "answer": "reset.css обнуляет все стандартные стили браузера (отступы, размеры заголовков, маркеры списков). normalize.css сохраняет полезные базовые стили и приводит их к единому предсказуемому виду во всех браузерах.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "html-css-11",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 11,
+      "question": "Что такое Critical CSS?",
+      "answer": "Минимальный набор стилей для отрисовки первого экрана (выше линии сгиба). Встраивается инлайново в <head> для мгновенного отображения интерфейса, пока основной тяжелый CSS грузится асинхронно.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "html-css-12",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 12,
+      "question": "Что такое специфичность селекторов в CSS?",
+      "answer": "Вес селектора при конфликте правил (по возрастанию): теги/псевдоэлементы (0-0-1) < классы, атрибуты, псевдоклассы (0-1-0) < ID (1-0-0) < инлайн-стили (1-0-0-0). Модификатор !important перебивает все, но считается антипаттерном.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "html-css-13",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 13,
+      "question": "В чем разница между псевдоклассом и псевдоэлементом?",
+      "answer": "Псевдокласс (:hover, :focus, :nth-child) описывает особое состояние существующего элемента. Псевдоэлемент (::before, ::after, ::placeholder) создает виртуальный узел, которого нет в DOM, для декора или части текста.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "html-css-14",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 14,
+      "question": "Что такое блочная модель CSS (Box Model)?",
+      "answer": "Прямоугольная структура каждого элемента изнутри наружу: Content (содержимое) -> Padding (внутренний отступ) -> Border (рамка) -> Margin (внешний отступ).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "html-css-15",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 15,
+      "question": "Какую роль выполняет свойство box-sizing?",
+      "answer": "content-box (по умолчанию): width задает только ширину контента, а padding и border прибавляются сверху. border-box (стандарт): width включает контент, padding и border.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "html-css-16",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 16,
+      "question": "Какие виды позиционирования (position) существуют?",
+      "answer": "static (по умолчанию); relative (сдвиг относительно себя без выхода из потока); absolute (выпадает из потока, отсчет от ближайшего позиционированного предка); fixed (относительно окна браузера); sticky (гибрид relative и fixed, прилипает при скролле - удобно для шапок таблиц CRM).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "html-css-17",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 17,
+      "question": "Что делает свойство z-index?",
+      "answer": "Управляет наложением элементов по оси Z. Работает только на позиционированных элементах (position не static) или flex/grid-элементах внутри общего контекста наложения.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "html-css-18",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 18,
+      "question": "В чем разница между px, em и rem?",
+      "answer": "px — фиксированный пиксель. em зависит от font-size текущего или родительского элемента (может умножаться при вложенности). rem зависит строго от font-size корневого <html> (обычно 16px).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "html-css-19",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 19,
+      "question": "Разница между резиновой, адаптивной и отзывчивой версткой?",
+      "answer": "Резиновая (fluid): размеры в %, плавно тянется без смены структуры. Адаптивная (adaptive): жесткие макеты под конкретные брейкпоинты (@media). Отзывчивая (responsive): комбинация гибких сеток (Flex/Grid), относительных единиц и медиазапросов.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "html-css-20",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 20,
+      "question": "В чем разница между visibility: hidden и display: none?",
+      "answer": "display: none полностью убирает элемент из Render Tree и освобождает его место (вызывает reflow). visibility: hidden скрывает элемент визуально, но он продолжает занимать место в потоке.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "html-css-21",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 21,
+      "question": "Что такое Repaint и Reflow?",
+      "answer": "Reflow (Layout) — дорогой пересчет геометрии и позиций элементов на странице. Repaint — более дешевая перерисовка внешнего вида (color, background-color) без изменения геометрии.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "html-css-22",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 22,
+      "question": "Разница между относительной и абсолютной ссылкой?",
+      "answer": "Абсолютная содержит полный путь с протоколом и доменом (https://crm.app/logo.png). Относительная строится от текущего пути или корня сайта (./assets/logo.png, /logo.png).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "html-css-23",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 23,
+      "question": "В чем разница между тегом и элементом?",
+      "answer": "Тег — текст в угловых скобках в исходном HTML (<p>). Элемент — живой узел в DOM-дереве браузера, созданный на основе тегов с атрибутами и содержимым.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "html-css-24",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 24,
+      "question": "Когда использовать <button>, а когда <a>?",
+      "answer": "<a> — для навигации (переход на URL, якорь, скачивание файла). <button> — для действий в интерфейсе (отправка формы, открытие модалки, удаление сделки).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "html-css-25",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 25,
+      "question": "Для чего нужен атрибут type у кнопки (<button>)?",
+      "answer": "Внутри <form> кнопка по умолчанию имеет type=\"submit\" и отправляет форму с перезагрузкой. Для обычных UI-действий внутри формы обязательно ставят type=\"button\".",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "html-css-26",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 26,
+      "question": "В чем разница между checkbox и radio?",
+      "answer": "checkbox позволяет выбрать несколько независимых пунктов; radio объединяется общим атрибутом name и разрешает выбрать строго один вариант из группы.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "html-css-27",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 27,
+      "question": "Что такое наследование и каскадность в CSS?",
+      "answer": "Наследование — передача типографических свойств (color, font-family) от предков потомкам. Каскадность — алгоритм разрешения конфликтов правил по источнику, специфичности и порядку объявления (нижнее правило побеждает при равном весе).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "html-css-28",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 28,
+      "question": "Разница между контентными и декоративными изображениями?",
+      "answer": "Контентные несут смысл (аватар клиента, фото товара) — вставляются через <img alt=\"...\">. Декоративные украшают интерфейс (паттерны, стрелки) — задаются через CSS background-image или псевдоэлементы.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "html-css-29",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 29,
+      "question": "Почему у <img> и <input> нет ::before и ::after?",
+      "answer": "Псевдоэлементы вставляются внутрь элемента, а <img> и <input> — замещаемые (пустые) элементы, содержимое которых подставляется браузером извне и не может иметь дочерних узлов.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "html-css-30",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 30,
+      "question": "Что такое flex-контейнер и flex-элемент?",
+      "answer": "Flex-контейнер — родитель с display: flex или inline-flex. Flex-элементы — его прямые дочерние узлы первого уровня вложенности.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "html-css-31",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 31,
+      "question": "Что такое flex-ось?",
+      "answer": "Главная ось (Main Axis) задается через flex-direction (выравнивание по justify-content). Поперечная ось (Cross Axis) перпендикулярна главной (выравнивание по align-items).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "html-css-32",
+      "block": "Блок 1. HTML и CSS (Верстка, рендеринг, стилизация)",
+      "category": "html-css",
+      "number": 32,
+      "question": "Какие преимущества у SVG перед PNG или JPEG?",
+      "answer": "Бесконечное масштабирование без потери четкости (вектор), малый вес для иконок и логотипов, возможность менять цвет (fill, stroke) и анимировать элементы через CSS/JS.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-01",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 1,
+      "question": "Какие типы данных есть в JavaScript?",
+      "answer": "8 типов: 7 примитивных (number, bigint, string, boolean, undefined, null, symbol) и 1 ссылочный (object — объекты, массивы, функции, даты). Примечание: typeof null === 'object' — исторический баг JS.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-02",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 2,
+      "question": "Что такое NaN?",
+      "answer": "Not-a-Number — числовое значение ошибки вычислений (например, \"текст\" / 2). Не равно даже самому себе (NaN === NaN -> false); проверяется через Number.isNaN(val).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-03",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 3,
+      "question": "В чем разница между null и undefined?",
+      "answer": "undefined — переменная объявлена, но значение еще не присвоено (ставит движок). null присваивается разработчиком намеренно для обозначения пустого/отсутствующего значения.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-04",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 4,
+      "question": "Чем строгое равенство (===) отличается от нестрогого (==)?",
+      "answer": "=== сравнивает значение и тип без приведения (5 === \"5\" -> false). == перед сравнением приводит операнды к одному типу (обычно к числу), что дает неочевидные баги (\"\" == 0 -> true).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-06",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 6,
+      "question": "Что такое 'use strict' и зачем он нужен?",
+      "answer": "Строгий режим ES5: запрещает неявное создание глобальных переменных, выбрасывает ошибки при записи в защищенные свойства, делает this в обычных функциях равным undefined вместо window. В ES-модулях и классах включен по умолчанию.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-07",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 7,
+      "question": "Почему {a: 1} === {a: 1} вернет false?",
+      "answer": "Объекты передаются и сравниваются по ссылке (адресу в памяти). Два разных литерала объекта лежат в разных ячейках памяти, поэтому их ссылки не равны.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-08",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 8,
+      "question": "Как проверить идентичность двух объектов?",
+      "answer": "Поверхностно: сравнить количество ключей и значения первого уровня. Глубоко: рекурсивная проверка всех уровней вложенности или _.isEqual() (Lodash). JSON.stringify ненадежен из-за порядка ключей и пропуска функций/undefined.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-09",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 9,
+      "question": "Как сделать копию объекта?",
+      "answer": "Поверхностная: { ...obj } или Object.assign({}, obj) (вложенные объекты остаются по ссылке). Глубокая: нативный structuredClone(obj) или рекурсивное клонирование.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-10",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 10,
+      "question": "Чем отличаются var, let и const?",
+      "answer": "У var область видимости функциональная и всплытие с инициализацией undefined. У let / const область блочная {...} и временная мертвая зона (TDZ) до объявления. const запрещает переприсваивание ссылки, но мутировать свойства объекта внутри можно.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-11",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 11,
+      "question": "Как узнать, являются ли данные массивом?",
+      "answer": "Только через Array.isArray(data), так как typeof [] возвращает 'object'.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-12",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 12,
+      "question": "Какие перебирающие методы массивов вы знаете?",
+      "answer": "forEach (простой обход), map (трансформация в новый массив), filter (фильтрация в новый массив), reduce (свертка в одно значение), find / findIndex (поиск первого элемента), some / every (логическая проверка).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-13",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 13,
+      "question": "Как объединить массивы?",
+      "answer": "Через spread-оператор [...arr1, ...arr2] или arr1.concat(arr2) (оба способа иммутабельны).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-14",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 14,
+      "question": "Как узнать, находится ли элемент в массиве?",
+      "answer": "Для примитивов: arr.includes(item) или arr.indexOf(item) !== -1. Для объектов: arr.some(el => el.id === id).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-15",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 15,
+      "question": "Можно ли использовать цикл for...in для массивов?",
+      "answer": "Не рекомендуется: for...in предназначен для ключей объектов, перебирает индексы как строки, цепляет свойства из прототипа и не гарантирует порядок. Для массивов используют for...of или .forEach().",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-16",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 16,
+      "question": "Что такое поднятие (Hoisting)?",
+      "answer": "Механизм движка JS, при котором объявления Function Declaration и переменных var поднимаются в начало области видимости до выполнения кода.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-17",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 17,
+      "question": "Каким будет значение var при обращении до объявления?",
+      "answer": "undefined — объявление переменной всплыло, а присваивание значения осталось на исходной строке.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-18",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 18,
+      "question": "Что будет при обращении к let/const до объявления?",
+      "answer": "Ошибка ReferenceError, так как переменная находится во временной мертвой зоне (TDZ).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-19",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 19,
+      "question": "Что такое область видимости (Scope) и какая она бывает?",
+      "answer": "Зона видимости переменных: 1) Глобальная; 2) Функциональная; 3) Блочная ({...} для let / const); 4) Модульная (внутри ES-модуля).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-20",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 20,
+      "question": "Разница между Function Declaration и Function Expression?",
+      "answer": "Function Declaration (function fn() {}) всплывает целиком и доступна до строки объявления. Function Expression (const fn = function() {}) создается только в момент выполнения присваивания.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-21",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 21,
+      "question": "Что такое callback-функции?",
+      "answer": "Функция, переданная в другую функцию в качестве аргумента для отложенного вызова (например, обработчик события или коллбэк в .map()).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-22",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 22,
+      "question": "Чем стрелочная функция отличается от обычной?",
+      "answer": "Не имеет собственного this (берет из внешнего лексического окружения), не имеет псевдомассива arguments, не может вызываться через new как конструктор, имеет краткий синтаксис с неявным return.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-23",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 23,
+      "question": "Есть ли аналог arguments для стрелочных функций?",
+      "answer": "Да — rest-параметры (const fn = (...args) => args), которые собирают аргументы в настоящий массив.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-24",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 24,
+      "question": "Как вызвать функцию с задержкой в 5 секунд?",
+      "answer": "setTimeout(myFunc, 5000) (задержка задается в миллисекундах).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-25",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 25,
+      "question": "Что такое лексическое окружение (Lexical Environment)?",
+      "answer": "Скрытый внутренний объект при вызове функции/блока, состоящий из Environment Record (хранилище локальных переменных) и ссылки outer на внешнее лексическое окружение.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-26",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 26,
+      "question": "Что является глобальным лексическим окружением?",
+      "answer": "Верхний уровень окружения (связан с window в браузере или global в Node.js), у которого ссылка outer равна null.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-27",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 27,
+      "question": "Что такое замыкание (Closure) и для чего используется?",
+      "answer": "Способность функции запоминать переменные из внешнего лексического окружения даже после завершения внешней функции. Применяется для инкапсуляции (приватных переменных), каррирования, мемоизации и работы хуков React.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-28",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 28,
+      "question": "Что такое IIFE?",
+      "answer": "Immediately Invoked Function Expression — немедленно вызываемая функция (function() { ... })(). Применялась для изоляции области видимости до появления модулей и let / const.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-29",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 29,
+      "question": "Основные принципы ООП?",
+      "answer": "1) Инкапсуляция (сокрытие деталей реализации за публичным интерфейсом); 2) Наследование (переиспользование свойств и методов); 3) Полиморфизм (единый интерфейс — разная реализация); 4) Абстракция (выделение главных характеристик объекта).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-30",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 30,
+      "question": "Что такое this?",
+      "answer": "Контекст выполнения функции. В обычных функциях определяется в момент вызова (объект перед точкой), в стрелочных фиксируется в момент создания из внешней области.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-31",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 31,
+      "question": "Как можно изменить контекст вызова функции?",
+      "answer": "fn.call(ctx, a, b) (вызов сразу, аргументы через запятую), fn.apply(ctx, [a, b]) (вызов сразу, аргументы массивом), fn.bind(ctx, a) (возвращает новую функцию с привязанным контекстом).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-32",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 32,
+      "question": "Можно ли изменить контекст функции, возвращенной bind?",
+      "answer": "Нет, привязка через bind выполняется однократно и не переопределяется повторным bind, call или apply.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-33",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 33,
+      "question": "Можно ли изменить контекст стрелочной функции?",
+      "answer": "Нет, call, apply и bind игнорируют первый аргумент (контекст) у стрелочных функций.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-34",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 34,
+      "question": "Что такое прототип объекта?",
+      "answer": "Скрытый объект [[Prototype]], от которого текущий объект наследует свойства и методы при поиске вверх по цепочке вплоть до Object.prototype и null.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-35",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 35,
+      "question": "Как работает прототипное наследование в JS?",
+      "answer": "Объекты связаны внутренней ссылкой [[Prototype]] (Object.getPrototypeOf / Object.setPrototypeOf). При чтении свойства движок ищет его в самом объекте, затем поднимается по цепочке прототипов.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-36",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 36,
+      "question": "Как создать объект без прототипа?",
+      "answer": "Object.create(null) — создает чистый словарь без унаследованных методов вроде .toString().",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-37",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 37,
+      "question": "Как проверить, собственное ли свойство у объекта?",
+      "answer": "Через статический метод Object.hasOwn(obj, 'prop') (или obj.hasOwnProperty('prop')).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-38",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 38,
+      "question": "Как запретить изменять свойство объекта/прототипа?",
+      "answer": "Через Object.defineProperty(obj, 'prop', { writable: false, configurable: false }) или заморозить весь объект через Object.freeze(obj).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-39",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 39,
+      "question": "Чем функция-конструктор отличается от класса (class)?",
+      "answer": "Класс нельзя вызвать без new, код внутри всегда в 'use strict', методы класса неперечисляемы (enumerable: false), и классы не всплывают.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-40",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 40,
+      "question": "Как сделать, чтобы метод класса попал в каждый экземпляр?",
+      "answer": "Объявить его через Class Fields как стрелочную функцию: sayHi = () => {...} (обычные методы sayHi() {} идут в prototype).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-41",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 41,
+      "question": "Что такое LocalStorage и SessionStorage?",
+      "answer": "Браузерные хранилища «ключ-значение» (строки, ~5-10 МБ). LocalStorage хранит данные бессрочно между сессиями и вкладками домена; SessionStorage очищается при закрытии вкладки.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-42",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 42,
+      "question": "Что такое Promise?",
+      "answer": "Объект-обертка для отложенного асинхронного результата. Имеет 3 состояния: pending (ожидание), fulfilled (успех), rejected (ошибка). Состояние меняется лишь один раз.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-43",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 43,
+      "question": "Для чего нужны Promise.all и Promise.race?",
+      "answer": "Promise.all ждет успешного выполнения всех промисов (падает сразу при первой ошибке — удобно для загрузки справочников CRM). Promise.race возвращает результат или ошибку самого быстрого промиса (для таймаутов).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-44",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 44,
+      "question": "Что такое async/await и зачем он нужен?",
+      "answer": "Синтаксический сахар над промисами для написания асинхронного кода в линейном стиле. async-функция всегда возвращает Promise, а await приостанавливает выполнение внутри нее без блокировки главного потока.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-45",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 45,
+      "question": "Как обработать ошибки в async/await?",
+      "answer": "Обернуть await в блок try { ... } catch (err) { ... } finally { ... }.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-46",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 46,
+      "question": "Что такое Event Loop (Цикл событий)?",
+      "answer": "Механизм координации асинхронности в однопоточном JS: 1) выполняется весь синхронный Call Stack; 2) опустошается вся очередь микрозадач (Promise.then, queueMicrotask); 3) при необходимости выполняется рендер; 4) берется одна задача из очереди макрозадач (setTimeout, события DOM, I/O), и цикл повторяется.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "javascript-47",
+      "block": "Блок 2. JavaScript (Основы, память, асинхронность, ООП)",
+      "category": "javascript",
+      "number": 47,
+      "question": "Что такое CRUD?",
+      "answer": "Четыре базовые операции работы с данными: Create (POST / INSERT), Read (GET / SELECT), Update (PUT, PATCH / UPDATE), Delete (DELETE).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "react-01",
+      "block": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "category": "react",
+      "number": 1,
+      "question": "Для чего нужен Virtual DOM в React?",
+      "answer": "Легкая JS-копия реального DOM в памяти. При обновлении состояния React сравнивает новое и старое дерево (алгоритм Diffing) и точечно обновляет в браузере только изменившиеся узлы (Reconciliation).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "react-02",
+      "block": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "category": "react",
+      "number": 2,
+      "question": "Разница между Virtual DOM и Shadow DOM?",
+      "answer": "Virtual DOM — механизм библиотек (React) для оптимизации рендера. Shadow DOM — нативная браузерная технология Web Components для изоляции разметки и CSS-стилей компонента от внешней страницы.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "react-03",
+      "block": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "category": "react",
+      "number": 3,
+      "question": "В чем разница между state и props?",
+      "answer": "props передаются извне от родителя и неизменяемы внутри компонента. state — локальное состояние самого компонента; его изменение запускает перерисовку.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "react-04",
+      "block": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "category": "react",
+      "number": 4,
+      "question": "Разница между классовым и функциональным компонентом?",
+      "answer": "Классовые наследуются от React.Component, используют this.state и методы жизненного цикла (legacy). Функциональные — обычные JS-функции, использующие хуки; код компактнее, чище и проще переиспользуется.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "react-05",
+      "block": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "category": "react",
+      "number": 5,
+      "question": "Методы жизненного цикла React и их аналоги на хуках?",
+      "answer": "1) Mounting (componentDidMount <-> useEffect(() => {}, [])); 2) Updating (componentDidUpdate <-> useEffect(() => {}, [dep])); 3) Unmounting (componentWillUnmount <-> функция очистки return () => {} внутри useEffect).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "react-06",
+      "block": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "category": "react",
+      "number": 6,
+      "question": "Как обновить state в классовом компоненте?",
+      "answer": "Через this.setState({ count: 1 }) или функциональную форму this.setState(prev => ({ count: prev.count + 1 })). Прямая мутация не вызывает рендер.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "react-07",
+      "block": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "category": "react",
+      "number": 7,
+      "question": "Почему setState (и сеттер useState) работает асинхронно?",
+      "answer": "Для производительности через батчинг (Batching): несколько вызовов обновления состояния внутри одного обработчика группируются в один общий ререндер.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "react-08",
+      "block": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "category": "react",
+      "number": 8,
+      "question": "Что нужно сделать, чтобы компонент обновился?",
+      "answer": "Изменить его собственный state (новой ссылкой), передать новые props от родителя или обновить значение подписанного Context.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "react-09",
+      "block": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "category": "react",
+      "number": 9,
+      "question": "Как предотвратить лишнее обновление компонента?",
+      "answer": "Обернуть компонент в React.memo, стабилизировать коллбэки через useCallback и вычисляемые объекты/массивы через useMemo, либо опустить состояние ниже по дереву.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "react-10",
+      "block": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "category": "react",
+      "number": 10,
+      "question": "Что такое PureComponent и в чем его особенность?",
+      "answer": "Базовый классовый компонент, автоматически реализующий shouldComponentUpdate с поверхностным сравнением props и state (аналог React.memo).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "react-11",
+      "block": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "category": "react",
+      "number": 11,
+      "question": "Для чего нужен атрибут key при рендере списков?",
+      "answer": "Позволяет React однозначно отслеживать добавление, удаление и перестановку элементов списка. Индекс массива нельзя использовать при сортировке, фильтрации или удалении элементов — нужен уникальный ID.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "react-12",
+      "block": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "category": "react",
+      "number": 12,
+      "question": "Для чего нужен Fragment (<>...</>)?",
+      "answer": "Группирует список элементов без создания лишнего оберточного <div> в DOM (важно для таблиц и Flex/Grid-раскладок).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "react-13",
+      "block": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "category": "react",
+      "number": 13,
+      "question": "Для чего нужны порталы (ReactDOM.createPortal)?",
+      "answer": "Позволяют рендерить компонент в другой DOM-узел (например, document.body), сохраняя контекст и всплытие событий React. Идеально для модальных окон и тултипов CRM поверх overflow: hidden.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "react-14",
+      "block": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "category": "react",
+      "number": 14,
+      "question": "Что такое refs?",
+      "answer": "Прямой доступ к реальному DOM-элементу (фокус инпута, скролл) или хранение мутабельного значения между рендерами без вызова перерисовки.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "react-15",
+      "block": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "category": "react",
+      "number": 15,
+      "question": "Что такое Context и сколько контекстов может быть в проекте?",
+      "answer": "Передача данных сквозь дерево компонентов без ручного прокидывания пропсов (Prop Drilling). В проекте может быть сколько угодно контекстов (AuthContext, ThemeContext, PermissionsContext).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "react-16",
+      "block": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "category": "react",
+      "number": 16,
+      "question": "Для чего нужны Render Props?",
+      "answer": "Паттерн переиспользования логики, при котором компонент принимает функцию через проп (render или children) и вызывает ее, передавая внутреннее состояние.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "react-17",
+      "block": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "category": "react",
+      "number": 17,
+      "question": "Для чего нужны HOCs (Higher-Order Components)?",
+      "answer": "Функция высшего порядка, принимающая компонент и возвращающая новый компонент с дополнительной логикой (например, проверка прав доступа withAuth).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "react-18",
+      "block": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "category": "react",
+      "number": 18,
+      "question": "Как реализовать предохранитель (Error Boundary)?",
+      "answer": "Классовый компонент с методами static getDerivedStateFromError(error) (для запасного UI) и componentDidCatch(error, info) (для отправки логов ошибок в мониторинг).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "react-19",
+      "block": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "category": "react",
+      "number": 19,
+      "question": "Какие возможности открывают хуки и какие хуки вы знаете?",
+      "answer": "Позволяют использовать стейт, эффекты и переиспользуемую логику в функциональных компонентах: useState, useEffect, useContext, useRef, useMemo, useCallback, useReducer, useLayoutEffect, useId.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "react-20",
+      "block": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "category": "react",
+      "number": 20,
+      "question": "Какие правила использования хуков?",
+      "answer": "1) Вызывать строго на верхнем уровне (не внутри if, циклов или вложенных функций — важен стабильный порядок вызовов). 2) Вызывать только внутри React-компонентов или кастомных хуков.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "react-21",
+      "block": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "category": "react",
+      "number": 21,
+      "question": "Для чего нужен useEffect?",
+      "answer": "Для выполнения побочных эффектов после отрисовки экрана браузером: HTTP-запросы, подписки на события/сокеты, таймеры, работа с localStorage.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "react-22",
+      "block": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "category": "react",
+      "number": 22,
+      "question": "Чем отличается useEffect от useLayoutEffect?",
+      "answer": "useEffect выполняется асинхронно после отрисовки кадра браузером. useLayoutEffect выполняется синхронно после мутации DOM, но до отрисовки экрана (нужен для замеров геометрии элементов без визуального мерцания).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "react-23",
+      "block": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "category": "react",
+      "number": 23,
+      "question": "Что такое «ленивая» инициализация в useState / useReducer?",
+      "answer": "Передача функции-инициализатора useState(() => heavyCalc()), чтобы тяжелое вычисление начального значения выполнилось строго один раз при первом рендере.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "react-24",
+      "block": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "category": "react",
+      "number": 24,
+      "question": "Чем useRef отличается от createRef?",
+      "answer": "createRef создает новый объект при каждом рендере класса, а useRef сохраняет одну и ту же ссылку { current } на протяжении всей жизни функционального компонента.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "react-25",
+      "block": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "category": "react",
+      "number": 25,
+      "question": "Для чего нужны useMemo и useCallback?",
+      "answer": "useMemo кэширует результат вычислений (значение, отфильтрованный список), а useCallback кэширует ссылку на функцию для предотвращения лишних ререндеров мемоизированных дочерних компонентов.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "react-26",
+      "block": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "category": "react",
+      "number": 26,
+      "question": "Для чего нужен Redux и какой у него Data Flow?",
+      "answer": "Предсказуемый менеджер глобального состояния с однонаправленным потоком данных: UI -> dispatch(action) -> Middleware -> Reducer -> Store -> UI.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "react-27",
+      "block": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "category": "react",
+      "number": 27,
+      "question": "Что такое Redux Middleware?",
+      "answer": "Прослойка между dispatch(action) и reducer для логирования, обработки ошибок и асинхронных запросов (Redux Thunk, RTK Query).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "react-28",
+      "block": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "category": "react",
+      "number": 28,
+      "question": "Где нужно делать Side Effects в Redux?",
+      "answer": "Только в Middleware (thunks, sagas, RTK Query) или в компонентах, но никогда внутри Reducer, который должен оставаться чистой синхронной функцией.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "react-29",
+      "block": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "category": "react",
+      "number": 29,
+      "question": "Что такое функция next() в Redux Middleware?",
+      "answer": "Передает экшен дальше следующему middleware в цепочке, а в конце — в reducer. Без вызова next(action) экшен не дойдет до стора.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "react-30",
+      "block": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "category": "react",
+      "number": 30,
+      "question": "Для чего нужны Redux-селекторы?",
+      "answer": "Извлекают нужный срез данных из стора (useSelector). Мемоизированные селекторы (createSelector) избегают лишних пересчетов и ререндеров.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "react-31",
+      "block": "Блок 3. React (Компоненты, хуки, оптимизация, Redux)",
+      "category": "react",
+      "number": 31,
+      "question": "Чем отличается action от action creator?",
+      "answer": "action — простой JS-объект с полем type ({ type: 'DEAL_ADDED', payload }). action creator — фабричная функция, возвращающая этот объект.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "sql-mysql-01",
+      "block": "Блок 4. Базы данных, SQL и MySQL (Фундамент CRM)",
+      "category": "sql-mysql",
+      "number": 1,
+      "question": "Реляционная БД (РСУБД) vs NoSQL?",
+      "answer": "РСУБД (MySQL, PostgreSQL) хранят данные в строгих таблицах со связями и гарантией целостности — стандарт для CRM. NoSQL (MongoDB, Redis) хранит документы/ключи без жесткой схемы (подходит для кэша, сессий, логов).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "sql-mysql-02",
+      "block": "Блок 4. Базы данных, SQL и MySQL (Фундамент CRM)",
+      "category": "sql-mysql",
+      "number": 2,
+      "question": "Что такое PRIMARY KEY и FOREIGN KEY?",
+      "answer": "PRIMARY KEY уникально идентифицирует строку таблицы (не NULL, не дублируется). FOREIGN KEY ссылается на PRIMARY KEY другой таблицы (например, company_id в deals), гарантируя ссылочную целостность.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "sql-mysql-03",
+      "block": "Блок 4. Базы данных, SQL и MySQL (Фундамент CRM)",
+      "category": "sql-mysql",
+      "number": 3,
+      "question": "Какие бывают типы связей между таблицами?",
+      "answer": "1) 1:1 (пользователь — профиль); 2) 1:N (один менеджер — много сделок); 3) M:N (сделки — товары через промежуточную pivot-таблицу deal_products).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "sql-mysql-04",
+      "block": "Блок 4. Базы данных, SQL и MySQL (Фундамент CRM)",
+      "category": "sql-mysql",
+      "number": 4,
+      "question": "Что такое нормализация БД (1НФ, 2НФ, 3НФ)?",
+      "answer": "Устранение дублирования и аномалий: 1НФ — атомарность значений в ячейках; 2НФ — зависимость всех неключевых полей от всего первичного ключа; 3НФ — отсутствие транзитивных зависимостей между неключевыми полями.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "sql-mysql-05",
+      "block": "Блок 4. Базы данных, SQL и MySQL (Фундамент CRM)",
+      "category": "sql-mysql",
+      "number": 5,
+      "question": "Разница между INNER JOIN, LEFT JOIN и RIGHT JOIN?",
+      "answer": "INNER JOIN возвращает только совпадения в обеих таблицах. LEFT JOIN возвращает все записи левой таблицы + совпадения справа (иначе NULL). RIGHT JOIN — зеркально LEFT JOIN.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "sql-mysql-06",
+      "block": "Блок 4. Базы данных, SQL и MySQL (Фундамент CRM)",
+      "category": "sql-mysql",
+      "number": 6,
+      "question": "В чем разница между WHERE и HAVING?",
+      "answer": "WHERE фильтрует строки до группировки GROUP BY. HAVING фильтрует уже сгруппированные результаты после GROUP BY с агрегатными функциями (HAVING SUM(amount) > 100000).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "sql-mysql-07",
+      "block": "Блок 4. Базы данных, SQL и MySQL (Фундамент CRM)",
+      "category": "sql-mysql",
+      "number": 7,
+      "question": "Как работают индексы в MySQL и в чем их минусы?",
+      "answer": "Структура (обычно B-Tree), ускоряющая поиск (SELECT, WHERE, JOIN, ORDER BY) без полного сканирования таблицы. Минусы: занимают место на диске и замедляют INSERT / UPDATE / DELETE из-за перестройки дерева индексов.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "sql-mysql-08",
+      "block": "Блок 4. Базы данных, SQL и MySQL (Фундамент CRM)",
+      "category": "sql-mysql",
+      "number": 8,
+      "question": "Что такое транзакция и принципы ACID?",
+      "answer": "Неделимая группа SQL-запросов («всё или ничего» с откатом ROLLBACK). ACID: Atomicity (атомарность), Consistency (согласованность), Isolation (изолированность), Durability (долговечность после COMMIT).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "sql-mysql-09",
+      "block": "Блок 4. Базы данных, SQL и MySQL (Фундамент CRM)",
+      "category": "sql-mysql",
+      "number": 9,
+      "question": "Разница между DELETE, TRUNCATE и DROP?",
+      "answer": "DELETE удаляет строки по условию WHERE с записью в лог (можно откатить, AUTO_INCREMENT сохраняется). TRUNCATE мгновенно очищает всю таблицу и сбрасывает счетчик. DROP удаляет саму таблицу и ее структуру.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "sql-mysql-10",
+      "block": "Блок 4. Базы данных, SQL и MySQL (Фундамент CRM)",
+      "category": "sql-mysql",
+      "number": 10,
+      "question": "Что такое SQL-инъекция и как от нее защититься?",
+      "answer": "Внедрение вредоносного SQL-кода через пользовательский ввод. Защита: подготовленные выражения (Prepared Statements) с параметризацией запросов или использование ORM (Prisma, TypeORM, Sequelize).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "typescript-api-01",
+      "block": "Блок 5. TypeScript и Backend / API (Архитектура приложения)",
+      "category": "typescript-api",
+      "number": 1,
+      "question": "Зачем нужен TypeScript в CRM-проекте?",
+      "answer": "Обеспечивает статическую типизацию десятков сложных сущностей (Лиды, Сделки, Контакты, Роли), ловит ошибки на этапе сборки, дает автодополнение в IDE и фиксирует контракты между фронтендом и бэкендом.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "typescript-api-03",
+      "block": "Блок 5. TypeScript и Backend / API (Архитектура приложения)",
+      "category": "typescript-api",
+      "number": 3,
+      "question": "Что такое Generics (Дженерики) в TypeScript?",
+      "answer": "Параметры типов для создания универсальных интерфейсов и функций без потери строгой типизации: interface PaginatedResponse<T> { items: T[]; total: number; page: number; }",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "typescript-api-04",
+      "block": "Блок 5. TypeScript и Backend / API (Архитектура приложения)",
+      "category": "typescript-api",
+      "number": 4,
+      "question": "Чем отличается any от unknown?",
+      "answer": "any полностью отключает проверку типов. unknown принимает любое значение, но требует явной проверки типа (Type Guard) перед обращением к свойствам и методам.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "typescript-api-05",
+      "block": "Блок 5. TypeScript и Backend / API (Архитектура приложения)",
+      "category": "typescript-api",
+      "number": 5,
+      "question": "REST API: основные HTTP-методы и статус-коды в CRM?",
+      "answer": "Методы: GET (чтение), POST (создание), PUT (полная замена), PATCH (частичное обновление — например, смена этапа сделки), DELETE. Коды: 200 OK, 201 Created, 400 Bad Request, 401 Unauthorized, 403 Forbidden (нет прав), 404 Not Found, 500 Server Error.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "typescript-api-06",
+      "block": "Блок 5. TypeScript и Backend / API (Архитектура приложения)",
+      "category": "typescript-api",
+      "number": 6,
+      "question": "Аутентификация и авторизация через JWT (Access + Refresh)?",
+      "answer": "Аутентификация проверяет личность, авторизация — права доступа. Короткоживущий Access Token (15-30 мин) передается в заголовке Authorization: Bearer <token>; долгоживущий Refresh Token хранится в HttpOnly cookie и обновляет пару токенов без повторного логина.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "typescript-api-07",
+      "block": "Блок 5. TypeScript и Backend / API (Архитектура приложения)",
+      "category": "typescript-api",
+      "number": 7,
+      "question": "Что такое CORS и почему он возникает при разработке?",
+      "answer": "Механизм безопасности браузера, блокирующий запросы между разными origin (домен/порт), если сервер явно не разрешил источник в заголовке Access-Control-Allow-Origin. Настраивается на бэкенде.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "crm-architecture-01",
+      "block": "Блок 6. Специфика CRM-систем (Бизнес-логика и продакшн)",
+      "category": "crm-architecture",
+      "number": 1,
+      "question": "Что такое Soft Delete и зачем он нужен в CRM?",
+      "answer": "Мягкое удаление: вместо физического DELETE в таблицу добавляется колонка deleted_at (по умолчанию NULL). Выборки фильтруются по WHERE deleted_at IS NULL, что позволяет восстанавливать записи из «Корзины» и не ломать финансовую аналитику.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "crm-architecture-02",
+      "block": "Блок 6. Специфика CRM-систем (Бизнес-логика и продакшн)",
+      "category": "crm-architecture",
+      "number": 2,
+      "question": "Как проектировать воронки продаж (Pipelines & Stages) в БД?",
+      "answer": "Нельзя хардкодить статусы строками в коде. Создаются таблицы pipelines (Воронки) и stages (Этапы с pipeline_id, order_index, color), а таблица deals ссылается на stage_id. Это позволяет гибко настраивать колонки Kanban-доски.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "crm-architecture-03",
+      "block": "Блок 6. Специфика CRM-систем (Бизнес-логика и продакшн)",
+      "category": "crm-architecture",
+      "number": 3,
+      "question": "Как реализовать Audit Log (Историю изменений карточки)?",
+      "answer": "Отдельная таблица activity_logs (entity_type, entity_id, user_id, action, old_value JSON, new_value JSON, created_at). При обновлении сущности на бэкенде фиксируется разница между старым и новым состоянием.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "crm-architecture-04",
+      "block": "Блок 6. Специфика CRM-систем (Бизнес-логика и продакшн)",
+      "category": "crm-architecture",
+      "number": 4,
+      "question": "Как оптимизировать таблицы на 10 000+ записей?",
+      "answer": "Backend: пагинация (LIMIT/OFFSET или cursor-based), фильтрация и сортировка строго в SQL. Frontend: виртуализация списка (@tanstack/react-virtual — рендер только видимых строк в DOM) и debounce (300-500 мс) для поисковой строки.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "crm-architecture-05",
+      "block": "Блок 6. Специфика CRM-систем (Бизнес-логика и продакшн)",
+      "category": "crm-architecture",
+      "number": 5,
+      "question": "Как устроена ролевая модель доступа (RBAC) в CRM?",
+      "answer": "Связка Users -> Roles (Admin, Head, Manager) -> Permissions (deals.view_all, deals.delete). Guard/middleware на бэкенде проверяет права и ограничивает выборку (менеджер видит только свои сделки по owner_id, руководитель — весь отдел).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "crm-architecture-06",
+      "block": "Блок 6. Специфика CRM-систем (Бизнес-логика и продакшн)",
+      "category": "crm-architecture",
+      "number": 6,
+      "question": "Что такое Optimistic UI на примере Kanban-доски?",
+      "answer": "При перетаскивании карточки сделки в новую колонку UI перемещает ее мгновенно, не дожидаясь ответа API. Параллельно идет PATCH-запрос; при ошибке валидации на сервере карточка откатывается назад с уведомлением пользователя.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "docker-01",
+      "block": "Блок 7. Docker (Контейнеризация и среда разработки/продакшна)",
+      "category": "docker",
+      "number": 1,
+      "question": "Разница между контейнером и виртуальной машиной (VM)?",
+      "answer": "VM эмулирует железо и запускает полноценную гостевую ОС (тяжело, медленный старт). Контейнер изолирует процесс на уровне ОС и использует ядро хост-машины — стартует за секунды и потребляет минимум ресурсов.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "docker-02",
+      "block": "Блок 7. Docker (Контейнеризация и среда разработки/продакшна)",
+      "category": "docker",
+      "number": 2,
+      "question": "Что такое Docker Image и Docker Container?",
+      "answer": "Image (образ) — неизменяемый (read-only) шаблон со слоями ФС и кодом приложения. Container (контейнер) — запущенный экземпляр образа с верхним изменяемым слоем для работы приложения.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "docker-03",
+      "block": "Блок 7. Docker (Контейнеризация и среда разработки/продакшна)",
+      "category": "docker",
+      "number": 3,
+      "question": "Зачем нужны Multi-stage builds в Dockerfile?",
+      "answer": "Чтобы не тащить компиляторы, devDependencies и исходники TS в финальный продакшн-образ: на этапе builder проект компилируется, а в чистый образ runner копируется только готовая папка сборки.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "docker-04",
+      "block": "Блок 7. Docker (Контейнеризация и среда разработки/продакшна)",
+      "category": "docker",
+      "number": 4,
+      "question": "В чем разница между COPY и ADD в Dockerfile?",
+      "answer": "COPY — явное копирование локальных файлов в образ (рекомендуемый стандарт). ADD дополнительно умеет распаковывать tar-архивы и качать файлы по URL.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "docker-05",
+      "block": "Блок 7. Docker (Контейнеризация и среда разработки/продакшна)",
+      "category": "docker",
+      "number": 5,
+      "question": "В чем разница между CMD и ENTRYPOINT?",
+      "answer": "ENTRYPOINT задает основной исполняемый процесс контейнера, а CMD — аргументы по умолчанию для него (которые легко переопределить при запуске docker run).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "docker-06",
+      "block": "Блок 7. Docker (Контейнеризация и среда разработки/продакшна)",
+      "category": "docker",
+      "number": 6,
+      "question": "Зачем нужен .dockerignore?",
+      "answer": "Исключает тяжелые и лишние файлы (node_modules, .git, локальные .env, логи) из контекста сборки docker build, ускоряя сборку и защищая секреты от попадания в образ.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "docker-07",
+      "block": "Блок 7. Docker (Контейнеризация и среда разработки/продакшна)",
+      "category": "docker",
+      "number": 7,
+      "question": "Как сохранять данные БД при пересоздании контейнера?",
+      "answer": "Использовать Docker Volumes (управляются Docker, стандарт для MySQL/PostgreSQL) или Bind mounts, так как файловая система внутри контейнера эфемерна.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "docker-08",
+      "block": "Блок 7. Docker (Контейнеризация и среда разработки/продакшна)",
+      "category": "docker",
+      "number": 8,
+      "question": "Зачем нужен docker compose для CRM-проекта?",
+      "answer": "Позволяет описать в одном YAML-файле и поднять одной командой весь связанный стек: Frontend, Backend API, БД, Redis и воркеры с общими сетями и переменными окружения.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "docker-09",
+      "block": "Блок 7. Docker (Контейнеризация и среда разработки/продакшна)",
+      "category": "docker",
+      "number": 9,
+      "question": "Как гарантировать порядок запуска API после готовности БД?",
+      "answer": "Использовать depends_on с условием condition: service_healthy в паре с блоком healthcheck у контейнера базы данных.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "docker-10",
+      "block": "Блок 7. Docker (Контейнеризация и среда разработки/продакшна)",
+      "category": "docker",
+      "number": 10,
+      "question": "Базовые правила безопасности Docker-контейнеров?",
+      "answer": "Запускать приложение не от root (директива USER), не зашивать секреты в слои образа, использовать актуальные минимальные базовые образы и ограничивать лимиты памяти/CPU.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "aws-01",
+      "block": "Блок 8. AWS (Amazon Web Services: инфраструктура и деплой)",
+      "category": "aws",
+      "number": 1,
+      "question": "Разница между IaaS, PaaS и SaaS на примере AWS?",
+      "answer": "IaaS (EC2) — аренда виртуального сервера с полным контролем ОС. PaaS / Managed (RDS, ECS/Fargate, Elastic Beanstalk) — AWS управляет серверами, патчами и бэкапами. SaaS — готовое приложение для конечного пользователя (сама CRM).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "aws-02",
+      "block": "Блок 8. AWS (Amazon Web Services: инфраструктура и деплой)",
+      "category": "aws",
+      "number": 2,
+      "question": "Что такое Amazon EC2 и когда его выбирают?",
+      "answer": "Виртуальные серверы в облаке. Выбирают на старте проекта, когда нужен полный контроль над ОС, Docker-хост под монолит/стек сервисов или предсказуемая фиксированная стоимость.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "aws-03",
+      "block": "Блок 8. AWS (Amazon Web Services: инфраструктура и деплой)",
+      "category": "aws",
+      "number": 3,
+      "question": "Что такое Amazon S3 и как он используется в CRM?",
+      "answer": "Объектное хранилище для файлов (аватары, договоры, счета PDF, вложения к сделкам). Выносит файлы с диска API-сервера; для безопасного скачивания применяют временные Pre-signed URLs.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "aws-04",
+      "block": "Блок 8. AWS (Amazon Web Services: инфраструктура и деплой)",
+      "category": "aws",
+      "number": 4,
+      "question": "Amazon RDS vs БД в Docker на EC2?",
+      "answer": "RDS — управляемая реляционная БД с автоматическими бэкапами, восстановлением на момент времени (PITR) и отказоустойчивостью (Multi-AZ). БД в Docker дешевле на старте, но требует ручной настройки бэкапов и мониторинга.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "aws-05",
+      "block": "Блок 8. AWS (Amazon Web Services: инфраструктура и деплой)",
+      "category": "aws",
+      "number": 5,
+      "question": "Что такое VPC, Public/Private Subnet, Security Group и NACL?",
+      "answer": "VPC — изолированная облачная сеть. Public Subnet имеет выход в интернет (для ALB), Private Subnet скрыта от прямого доступа извне (для БД и бэкенда). Security Group — stateful-файрвол уровня инстанса; NACL — stateless-файрвол уровня подсети.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "aws-06",
+      "block": "Блок 8. AWS (Amazon Web Services: инфраструктура и деплой)",
+      "category": "aws",
+      "number": 6,
+      "question": "Зачем нужен Application Load Balancer (ALB) и HTTPS?",
+      "answer": "ALB распределяет входящий HTTP/HTTPS-трафик между контейнерами/инстансами, проверяет их здоровье (health checks) и терминирует SSL/TLS-сертификаты из AWS ACM.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "aws-07",
+      "block": "Блок 8. AWS (Amazon Web Services: инфраструктура и деплой)",
+      "category": "aws",
+      "number": 7,
+      "question": "Разница между IAM Role, IAM User и IAM Policy?",
+      "answer": "IAM Policy — JSON-документ с правилами доступа. IAM User — постоянные ключи доступа для человека/внешней системы. IAM Role — временные права, выдаваемые самому сервису (EC2, ECS) без хранения статических ключей в коде.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "aws-08",
+      "block": "Блок 8. AWS (Amazon Web Services: инфраструктура и деплой)",
+      "category": "aws",
+      "number": 8,
+      "question": "Где безопасно хранить секреты и пароли в AWS?",
+      "answer": "В AWS Secrets Manager (с поддержкой автоматической ротации ключей) или в AWS Systems Manager (SSM) Parameter Store (тип SecureString).",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "aws-09",
+      "block": "Блок 8. AWS (Amazon Web Services: инфраструктура и деплой)",
+      "category": "aws",
+      "number": 9,
+      "question": "Что такое CloudWatch и зачем он нужен в CRM?",
+      "answer": "Единая система логов и метрик (CPU, память, время ответа API, 5xx-ошибки) с настройкой тревог (Alarms) при деградации сервиса или заполнении диска БД.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    },
+    {
+      "id": "aws-10",
+      "block": "Блок 8. AWS (Amazon Web Services: инфраструктура и деплой)",
+      "category": "aws",
+      "number": 10,
+      "question": "Как оптимизировать расходы на AWS (базовый FinOps)?",
+      "answer": "Кэшировать статику и медиа через CloudFront (снижает дорогой исходящий трафик), удалять неиспользуемые Elastic IP и старые EBS-снапшоты, настраивать lifecycle-правила в S3 и подбирать инстансы под реальную нагрузку.",
+      "agent_prompt_hint": "Ответь кратко по сути, затем дай пример в контексте CRM и назови частую ошибку на собеседовании.",
+      "review": {
+        "status": "new",
+        "ease": 2.5,
+        "repetitions": 0,
+        "last_reviewed_at": null
+      }
+    }
+  ]
+}
